@@ -2,50 +2,53 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=30&duration=3000&pause=800&color=38BDF8&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Tansiv+Jubayer;Full-Stack+Developer;AI+%26+Machine+Learning+Engineer;Data+Analytics+%26+BI+Specialist" alt="Typing introduction" />
+# Tansiv Jubayer
 
-### Building intelligent, scalable products from data to deployment
+### Full-Stack Developer · Data Analyst · Applied AI/ML
 
-I design full-stack web applications and AI-powered solutions that turn real-world problems into practical digital products. My interests include modern web development, machine learning, data analytics, computer vision, and research-driven engineering.
+I build practical software that connects thoughtful user experiences, reliable engineering, and data-informed intelligence.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://tansiv.github.io/Tansiv_Jubayer_portfolio-website/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tansiv-jubayer/)
 [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jtansiv@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Tansiv)
 
-![Profile Views](https://komarev.com/ghpvc/?username=Tansiv&label=PROFILE+VIEWS&style=flat-square&color=38bdf8)
+![Profile views](https://komarev.com/ghpvc/?username=Tansiv&label=PROFILE%20VIEWS&style=flat-square&color=38BDF8)
 ![Followers](https://img.shields.io/github/followers/Tansiv?label=FOLLOWERS&style=flat-square&logo=github&color=181717)
-![Public Repositories](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FTansiv&query=%24.public_repos&label=PUBLIC%20REPOS&logo=github&style=flat-square&color=38bdf8)
+![Public repositories](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FTansiv&query=%24.public_repos&label=PUBLIC%20REPOS&logo=github&style=flat-square&color=38BDF8)
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## 👋 About me
 
-- 📍 Based in Dhaka, Bangladesh
-- 🌐 Full-stack developer working across frontend, backend, APIs, databases, and deployment
-- 📊 Data analyst focused on business intelligence, dashboards, forecasting, and decision-ready insights
-- 🤖 Machine learning developer with experience in predictive modeling, computer vision, NLP, and applied AI
-- 🧪 Published co-author on four peer-reviewed papers across IEEE and Springer
-- 🚀 Interested in production systems, MLOps, cloud deployment, and scalable software architecture
+Based in **Dhaka, Bangladesh**, I work across the full product lifecycle—from building web interfaces and APIs to analyzing data and applying machine learning. I enjoy turning complex problems into useful, maintainable products.
+
+- 🌐 Full-stack development: frontend, backend, APIs, databases, and deployment
+- 📊 Data analytics: business intelligence, dashboards, forecasting, and decision-ready insights
+- 🤖 Applied AI/ML: predictive modeling, computer vision, NLP, and machine learning
+- 📝 Published co-author on **four peer-reviewed papers** across IEEE and Springer
+- 🚀 Interested in production systems, MLOps, cloud deployment, and scalable architecture
 - 🤝 Open to software engineering roles, research collaboration, freelance work, and meaningful technical projects
 
----
+## 🧭 What I work on
 
-## 🧰 Technology Stack
+| Product engineering | Data & intelligence | Research & experimentation |
+|:--|:--|:--|
+| Responsive web applications, APIs, authentication, and database-backed services | Analytics workflows, reporting, forecasting, and interactive dashboards | Machine learning, computer vision, NLP, and applied research prototypes |
+
+## 🧰 Technology toolkit
 
 | Frontend & UI | Backend & APIs | AI & Data Science |
 |:---:|:---:|:---:|
-| `HTML` `CSS` `JavaScript` `TypeScript` `React` `Next.js` `Bootstrap` `Tailwind CSS` | `Node.js` `Express` `Python` `Flask` `REST APIs` `Authentication` | `Pandas` `NumPy` `Scikit-learn` `TensorFlow` `PyTorch` `XGBoost` |
+| `HTML` `CSS` `JavaScript` `TypeScript` `React` `Next.js` `Bootstrap` `Tailwind CSS` | `Node.js` `Express` `Python` `Flask` `REST APIs` `Authentication` | `Pandas` `NumPy` `Scikit-learn` `TensorFlow` `PyTorch` `Jupyter` |
 
-| Databases | Analytics & BI | Developer Tools |
+| Databases | Analytics & BI | Engineering tools |
 |:---:|:---:|:---:|
-| `MySQL` `PostgreSQL` `MongoDB` `SQL Server` | `Power BI` `Tableau` `Excel` `Statistics` `Data Visualization` | `Git` `GitHub` `GitHub Actions` `Docker` `Jupyter` `VS Code` |
+| `MySQL` `PostgreSQL` `MongoDB` `SQL Server` | `Power BI` `Tableau` `Excel` `Statistics` `Data Visualization` | `Git` `GitHub` `GitHub Actions` `Docker` `VS Code` |
 
----
-
-## 🚀 Featured Projects
+## 🚀 Selected projects
 
 <table>
   <tr>
@@ -86,61 +89,43 @@ I design full-stack web applications and AI-powered solutions that turn real-wor
   </tr>
 </table>
 
-<p align="center">
-  <a href="https://github.com/Tansiv?tab=repositories"><img src="https://img.shields.io/badge/View_All_Repositories-38BDF8?style=for-the-badge&logo=github&logoColor=white" alt="View all repositories" /></a>
-</p>
+<div align="center">
 
----
+[![Browse all repositories](https://img.shields.io/badge/Explore-all%20repositories-38BDF8?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Tansiv?tab=repositories)
 
-## 📚 Selected Research
+</div>
+
+## 📚 Selected research
 
 - **Sustainable and green energy demand forecasting in Bangladesh** — [IEEE paper](https://ieeexplore.ieee.org/abstract/document/11381781)
 - **Sugarcane leaf disease detection using deep learning** — [Springer paper](https://link.springer.com/chapter/10.1007/978-981-96-6303-3_20)
 - **Earthquake magnitude prediction using machine learning** — Comparative modeling and evaluation for seismic prediction
 - **REMP: Rare and endangered medicinal plant classification** — [IEEE paper](https://ieeexplore.ieee.org/abstract/document/11171802)
 
----
+## 📈 GitHub at a glance
 
-## 📈 GitHub Activity
+<!-- Kept intentionally lightweight: these badges use GitHub/Shields endpoints rather than third-party stats-card renderers. -->
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Tansiv&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&theme=transparent&title_color=38BDF8&text_color=94A3B8&icon_color=38BDF8" alt="Tansiv's GitHub statistics" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tansiv&layout=compact&langs_count=8&hide_border=true&theme=transparent&title_color=38BDF8&text_color=94A3B8" alt="Tansiv's most used languages" />
+[![GitHub stars](https://img.shields.io/github/stars/Tansiv?affiliations=OWNER%2CCOLLABORATOR&style=flat-square&logo=github&label=STARS)](https://github.com/Tansiv?tab=repositories)
+[![Top language](https://img.shields.io/github/languages/top/Tansiv/Tansiv?style=flat-square&label=PROFILE%20REPO)](https://github.com/Tansiv/Tansiv)
+[![Last commit](https://img.shields.io/github/last-commit/Tansiv/Tansiv?style=flat-square&label=README%20UPDATED)](https://github.com/Tansiv/Tansiv/commits)
 
-<br/> 
-
-<img width="78%" src="https://streak-stats.demolab.com/?user=Tansiv&hide_border=true&theme=transparent&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8&sideLabels=94A3B8&dates=94A3B8" alt="Tansiv's contribution streak" />
-
-<br/>
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Tansiv&theme=github-compact&hide_border=true&area=true&color=38BDF8&line=38BDF8&point=38BDF8" alt="Tansiv's contribution activity graph" />
+**[View my contribution activity on GitHub](https://github.com/Tansiv?tab=overview&from=2024-01-01&to=2026-12-31)** · **[Browse repositories](https://github.com/Tansiv?tab=repositories)**
 
 </div>
 
-### Contribution Snake
+> Live contribution charts and animated contribution snakes are omitted here so this profile does not depend on third-party graph or generated-artifact services that can leave broken images. GitHub's profile and repository pages remain the source of truth for current activity.
+
+## 📬 Let’s connect
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Tansiv/Tansiv/output/dist/github-contribution-grid-snake-dark.svg">
-  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/Tansiv/Tansiv/output/dist/github-contribution-grid-snake.svg">
-</picture>
+**Open to full-stack development, data analytics, AI/ML, research, and software engineering opportunities.**
 
-</div>
-
-> The activity cards and snake animation depend on external services and refresh according to GitHub activity.
-
----
-
-## 📬 Let’s Connect
-
-<div align="center">
-
-**I am open to full-stack development, data analytics, AI/ML, research, and software engineering opportunities.**
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-0A66C2?style=flat-square&logo=googlechrome&logoColor=white)](https://tansiv.github.io/Tansiv_Jubayer_portfolio-website/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tansiv-jubayer/)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:jtansiv@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-0A66C2?style=flat-square&logo=googlechrome&logoColor=white)](https://tansiv.github.io/Tansiv_Jubayer_portfolio-website/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tansiv-jubayer/)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:jtansiv@gmail.com)
 
 </div>
