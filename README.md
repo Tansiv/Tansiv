@@ -38,47 +38,107 @@
 
 ## About
 
-I work across the **full product lifecycle**: building interfaces and APIs, analyzing data, and applying machine learning. I turn complex problems into useful, maintainable products.
+<div align="center">
+
+*I work across the full product lifecycle: building interfaces and APIs, analyzing data, and applying machine learning.*
+*I turn complex problems into useful, maintainable products.*
+
+</div>
+
+<br>
 
 <table>
   <tr>
-    <td width="33%" valign="top">
-      <b>Build</b><br>
-      Responsive web apps, REST APIs, authentication, databases, and deployment.
+    <td width="33%" valign="top" align="center">
+      <img alt="Build" src="https://img.shields.io/badge/BUILD-Full--Stack-7C3AED?style=for-the-badge&logo=react&logoColor=white" />
+      <p>Responsive web apps, REST APIs, authentication, databases, and deployment.</p>
+      <img alt="Frontend" src="https://img.shields.io/badge/Frontend-7C3AED?style=flat-square" /> <img alt="Backend" src="https://img.shields.io/badge/Backend-7C3AED?style=flat-square" /> <img alt="APIs" src="https://img.shields.io/badge/APIs-7C3AED?style=flat-square" /> <img alt="Databases" src="https://img.shields.io/badge/Databases-7C3AED?style=flat-square" />
     </td>
-    <td width="33%" valign="top">
-      <b>Analyze</b><br>
-      BI dashboards, forecasting, RFM segmentation, and decision-ready insights.
+    <td width="33%" valign="top" align="center">
+      <img alt="Analyze" src="https://img.shields.io/badge/ANALYZE-Data%20%26%20BI-0E7490?style=for-the-badge&logo=powerbi&logoColor=white" />
+      <p>BI dashboards, forecasting, RFM segmentation, and decision-ready insights.</p>
+      <img alt="Dashboards" src="https://img.shields.io/badge/Dashboards-0E7490?style=flat-square" /> <img alt="Forecasting" src="https://img.shields.io/badge/Forecasting-0E7490?style=flat-square" /> <img alt="Reporting" src="https://img.shields.io/badge/Reporting-0E7490?style=flat-square" /> <img alt="Statistics" src="https://img.shields.io/badge/Statistics-0E7490?style=flat-square" />
     </td>
-    <td width="33%" valign="top">
-      <b>Model</b><br>
-      Predictive modeling, computer vision, NLP, and applied ML research.
+    <td width="33%" valign="top" align="center">
+      <img alt="Model" src="https://img.shields.io/badge/MODEL-Applied%20AI%2FML-4C1D95?style=for-the-badge&logo=tensorflow&logoColor=white" />
+      <p>Predictive modeling, computer vision, NLP, and applied research prototypes.</p>
+      <img alt="ML" src="https://img.shields.io/badge/ML-4C1D95?style=flat-square" /> <img alt="Computer Vision" src="https://img.shields.io/badge/Computer%20Vision-4C1D95?style=flat-square" /> <img alt="NLP" src="https://img.shields.io/badge/NLP-4C1D95?style=flat-square" /> <img alt="Research" src="https://img.shields.io/badge/Research-4C1D95?style=flat-square" />
     </td>
   </tr>
 </table>
 
-> **Currently exploring:** production systems · MLOps · cloud deployment · scalable architecture
+### At a glance
+
+<div align="center">
+
+| Location | Publications | Focus | Availability |
+|:---:|:---:|:---:|:---:|
+| ![Dhaka](https://img.shields.io/badge/Dhaka-Bangladesh-334155?style=for-the-badge) | ![Papers](https://img.shields.io/badge/4-Peer--reviewed%20papers-7C3AED?style=for-the-badge) | ![Focus](https://img.shields.io/badge/Web%20%C2%B7%20Data%20%C2%B7%20ML-0E7490?style=for-the-badge) | ![Open](https://img.shields.io/badge/Open%20to-Opportunities-15803D?style=for-the-badge) |
+
+</div>
+
+### Always learning
+
+| Now | Next |
+|:--|:--|
+| Full-stack web · Data analytics · Applied ML | Production systems · MLOps · Cloud deployment · Scalable architecture |
+
 > **Open to:** software engineering roles · research collaboration · freelance work · meaningful technical projects
 
 ## Core capabilities
 
-| Domain | What I deliver | Keywords |
-|:--|:--|:--|
-| **Full-stack development** | Frontend, backend, APIs, databases, deployment | `React` `Next.js` `Node.js` `Express` `REST APIs` `Authentication` |
-| **Data analytics & BI** | Dashboards, reporting, forecasting, insights | `Power BI` `Tableau` `Excel` `SQL` `Statistics` `Data Visualization` |
-| **Applied AI / ML** | Predictive models, vision, language, experiments | `Scikit-learn` `TensorFlow` `PyTorch` `Computer Vision` `NLP` |
-| **Research** | Peer-reviewed, reproducible experimentation | `IEEE` `Springer` `Forecasting` `Deep Learning` |
-| **Engineering practice** | Version control, automation, containers | `Git` `GitHub Actions` `Docker` `CI/CD` |
+### Skill map
+
+```mermaid
+mindmap
+  root((Tansiv Jubayer))
+    Full-Stack
+      React and Next.js
+      Node and Express
+      REST APIs and Auth
+      MySQL, PostgreSQL, MongoDB
+    Data and BI
+      Power BI and Tableau
+      Excel and SQL
+      Forecasting
+      Data Visualization
+    Applied AI and ML
+      Scikit-learn
+      TensorFlow and PyTorch
+      Computer Vision
+      NLP
+    Research
+      IEEE and Springer
+      Deep Learning
+      Time Series
+    Engineering
+      Git and GitHub Actions
+      Docker
+      CI/CD
+```
+
+### Capability matrix
+
+| Domain | What I deliver | Tools | Status |
+|:--|:--|:--|:--:|
+| **Full-stack development** | Frontend, backend, APIs, databases, deployment | <img alt="React" src="https://img.shields.io/badge/React-7C3AED?style=flat-square" /> <img alt="Next.js" src="https://img.shields.io/badge/Next.js-7C3AED?style=flat-square" /> <img alt="Node.js" src="https://img.shields.io/badge/Node.js-7C3AED?style=flat-square" /> <img alt="Express" src="https://img.shields.io/badge/Express-7C3AED?style=flat-square" /> <img alt="REST APIs" src="https://img.shields.io/badge/REST%20APIs-7C3AED?style=flat-square" /> | ![Core](https://img.shields.io/badge/-CORE-7C3AED?style=flat-square) |
+| **Data analytics & BI** | Dashboards, reporting, forecasting, insights | <img alt="Power BI" src="https://img.shields.io/badge/Power%20BI-0E7490?style=flat-square" /> <img alt="Tableau" src="https://img.shields.io/badge/Tableau-0E7490?style=flat-square" /> <img alt="Excel" src="https://img.shields.io/badge/Excel-0E7490?style=flat-square" /> <img alt="SQL" src="https://img.shields.io/badge/SQL-0E7490?style=flat-square" /> <img alt="Statistics" src="https://img.shields.io/badge/Statistics-0E7490?style=flat-square" /> | ![Core](https://img.shields.io/badge/-CORE-7C3AED?style=flat-square) |
+| **Applied AI / ML** | Predictive models, vision, language, experiments | <img alt="Scikit-learn" src="https://img.shields.io/badge/Scikit--learn-4C1D95?style=flat-square" /> <img alt="TensorFlow" src="https://img.shields.io/badge/TensorFlow-4C1D95?style=flat-square" /> <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-4C1D95?style=flat-square" /> <img alt="Computer Vision" src="https://img.shields.io/badge/Computer%20Vision-4C1D95?style=flat-square" /> <img alt="NLP" src="https://img.shields.io/badge/NLP-4C1D95?style=flat-square" /> | ![Core](https://img.shields.io/badge/-CORE-7C3AED?style=flat-square) |
+| **Research** | Peer-reviewed, reproducible experimentation | <img alt="IEEE" src="https://img.shields.io/badge/IEEE-155E75?style=flat-square" /> <img alt="Springer" src="https://img.shields.io/badge/Springer-155E75?style=flat-square" /> <img alt="Forecasting" src="https://img.shields.io/badge/Forecasting-155E75?style=flat-square" /> <img alt="Deep Learning" src="https://img.shields.io/badge/Deep%20Learning-155E75?style=flat-square" /> | ![Published](https://img.shields.io/badge/-PUBLISHED-15803D?style=flat-square) |
+| **Engineering practice** | Version control, automation, containers | <img alt="Git" src="https://img.shields.io/badge/Git-334155?style=flat-square" /> <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub%20Actions-334155?style=flat-square" /> <img alt="Docker" src="https://img.shields.io/badge/Docker-334155?style=flat-square" /> <img alt="CI/CD" src="https://img.shields.io/badge/CI/CD-334155?style=flat-square" /> | ![Growing](https://img.shields.io/badge/-GROWING-B45309?style=flat-square) |
+| **MLOps & cloud** | Production ML, cloud deployment, scalable architecture | <img alt="MLOps" src="https://img.shields.io/badge/MLOps-334155?style=flat-square" /> <img alt="Cloud" src="https://img.shields.io/badge/Cloud-334155?style=flat-square" /> <img alt="Architecture" src="https://img.shields.io/badge/Architecture-334155?style=flat-square" /> | ![Exploring](https://img.shields.io/badge/-EXPLORING-B45309?style=flat-square) |
 
 ### How I work
 
 ```mermaid
 flowchart LR
-    A[Problem & data] --> B[Design & architecture]
-    B --> C[Build & model]
-    C --> D[Test & evaluate]
-    D --> E[Deploy & monitor]
+    A([Problem and data]):::p --> B[Design and architecture]:::s
+    B --> C[Build and model]:::s
+    C --> D[Test and evaluate]:::s
+    D --> E([Deploy and monitor]):::p
     E -.feedback.-> A
+    classDef p fill:#7C3AED,stroke:#4C1D95,color:#ffffff
+    classDef s fill:#0E7490,stroke:#155E75,color:#ffffff
 ```
 
 ## Tech stack
