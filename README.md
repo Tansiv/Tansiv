@@ -223,22 +223,7 @@ Co-author of **four peer-reviewed papers** across IEEE and Springer.
 
 ## GitHub analytics
 
-<!-- Third-party cards below can occasionally rate-limit. If one breaks, delete it or self-host the service. -->
-
 <div align="center">
-
-<a href="https://github.com/Tansiv">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Tansiv&show_icons=true&hide_border=true&theme=transparent&title_color=A78BFA&icon_color=22D3EE&text_color=E5E7EB&include_all_commits=true" />
-    <img alt="GitHub stats" height="170" src="https://github-readme-stats.vercel.app/api?username=Tansiv&show_icons=true&hide_border=true&theme=transparent&title_color=7C3AED&icon_color=0E7490&text_color=334155&include_all_commits=true" />
-  </picture>
-</a>
-<a href="https://github.com/Tansiv?tab=repositories">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Tansiv&layout=compact&hide_border=true&theme=transparent&title_color=A78BFA&text_color=E5E7EB" />
-    <img alt="Most used languages" height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tansiv&layout=compact&hide_border=true&theme=transparent&title_color=7C3AED&text_color=334155" />
-  </picture>
-</a>
 
 <a href="https://github.com/Tansiv">
   <picture>
@@ -247,18 +232,37 @@ Co-author of **four peer-reviewed papers** across IEEE and Springer.
   </picture>
 </a>
 
-<a href="https://github.com/Tansiv">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Tansiv&hide_border=true&bg_color=0D1117&color=A78BFA&line=7C3AED&point=22D3EE&area=true&area_color=7C3AED" />
-    <img alt="Contribution activity graph" width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Tansiv&hide_border=true&bg_color=FFFFFF&color=7C3AED&line=7C3AED&point=0E7490&area=true&area_color=7C3AED" />
-  </picture>
-</a>
+<br><br>
 
-<a href="https://github.com/ryo-ma/github-profile-trophy">
-  <img alt="GitHub trophies" src="https://github-profile-trophy.vercel.app/?username=Tansiv&theme=flat&no-frame=true&no-bg=true&column=7&margin-w=8" />
-</a>
+**Account**
+
+[![Stars](https://img.shields.io/github/stars/Tansiv?affiliations=OWNER%2CCOLLABORATOR&style=for-the-badge&logo=github&label=STARS&color=7C3AED)](https://github.com/Tansiv?tab=repositories)
+[![Followers](https://img.shields.io/github/followers/Tansiv?style=for-the-badge&logo=github&label=FOLLOWERS&color=0E7490)](https://github.com/Tansiv?tab=followers)
+[![Repositories](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FTansiv&query=%24.public_repos&label=REPOSITORIES&logo=github&style=for-the-badge&color=4C1D95)](https://github.com/Tansiv?tab=repositories)
+
+**Main language per project**
+
+[![Spendwise](https://img.shields.io/github/languages/top/Tansiv/spendwise?label=Spendwise&style=flat-square&color=7C3AED)](https://github.com/Tansiv/spendwise)
+[![Northline Studio](https://img.shields.io/github/languages/top/Tansiv/northline-studio?label=Northline%20Studio&style=flat-square&color=7C3AED)](https://github.com/Tansiv/northline-studio)
+[![IRC Intelligence Dashboard](https://img.shields.io/github/languages/top/Tansiv/IRC-intelligence-dashboard?label=IRC%20Dashboard&style=flat-square&color=7C3AED)](https://github.com/Tansiv/IRC-intelligence-dashboard)
+[![FunQuiz3D](https://img.shields.io/github/languages/top/Tansiv/FunQuiz3D?label=FunQuiz3D&style=flat-square&color=7C3AED)](https://github.com/Tansiv/FunQuiz3D)
+[![Task Manager](https://img.shields.io/github/languages/top/Tansiv/task-manager?label=Task%20Manager&style=flat-square&color=7C3AED)](https://github.com/Tansiv/task-manager)
+[![OIBSIP](https://img.shields.io/github/languages/top/Tansiv/OIBSIP?label=OIBSIP&style=flat-square&color=7C3AED)](https://github.com/Tansiv/OIBSIP)
+
+**[Contribution activity](https://github.com/Tansiv?tab=overview&from=2024-01-01&to=2026-12-31)** · **[All repositories](https://github.com/Tansiv?tab=repositories)**
 
 </div>
+
+<!--
+  OPTIONAL: self-generated metrics card (no third-party server, so it cannot break).
+  1. Add .github/workflows/metrics.yml to this profile repo (see the workflow file provided).
+  2. Run the workflow once (Actions > Metrics > Run workflow).
+  3. Then uncomment the block below.
+
+  <div align="center">
+    <img alt="GitHub metrics" width="100%" src="./github-metrics.svg" />
+  </div>
+-->
 
 ## Let's work together
 
