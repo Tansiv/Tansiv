@@ -223,11 +223,11 @@ flowchart LR
       <a href="https://github.com/Tansiv/spendwise"><img alt="Spendwise last commit" src="https://img.shields.io/github/last-commit/Tansiv/spendwise?style=flat-square&color=0E7490" /></a>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Tansiv/northline-studio">Northline Studio</a></h3>
-      <p>Modern web project showcasing responsive design and polished digital experiences.</p>
-      <p><code>Web Development</code> <code>UI/UX</code></p>
-      <a href="https://github.com/Tansiv/northline-studio"><img alt="Northline Studio stars" src="https://img.shields.io/github/stars/Tansiv/northline-studio?style=flat-square&color=7C3AED" /></a>
-      <a href="https://github.com/Tansiv/northline-studio"><img alt="Northline Studio last commit" src="https://img.shields.io/github/last-commit/Tansiv/northline-studio?style=flat-square&color=0E7490" /></a>
+      <h3><a href="https://github.com/Tansiv/PaperPulse">PaperPulse</a></h3>
+      <p>AI-powered document intelligence system for extracting, analyzing, and understanding document content.</p>
+      <p><code>Python</code> <code>TypeScript</code> <code>AI/ML</code></p>
+      <a href="https://github.com/Tansiv/PaperPulse"><img alt="PaperPulse stars" src="https://img.shields.io/github/stars/Tansiv/PaperPulse?style=flat-square&color=7C3AED" /></a>
+      <a href="https://github.com/Tansiv/PaperPulse"><img alt="PaperPulse last commit" src="https://img.shields.io/github/last-commit/Tansiv/PaperPulse?style=flat-square&color=0E7490" /></a>
     </td>
   </tr>
   <tr>
@@ -303,13 +303,25 @@ Co-author of **four peer-reviewed papers** across IEEE and Springer.
 **Main language per project**
 
 [![Spendwise](https://img.shields.io/github/languages/top/Tansiv/spendwise?label=Spendwise&style=flat-square&color=7C3AED)](https://github.com/Tansiv/spendwise)
-[![Northline Studio](https://img.shields.io/github/languages/top/Tansiv/northline-studio?label=Northline%20Studio&style=flat-square&color=7C3AED)](https://github.com/Tansiv/northline-studio)
+[![PaperPulse](https://img.shields.io/github/languages/top/Tansiv/PaperPulse?label=PaperPulse&style=flat-square&color=7C3AED)](https://github.com/Tansiv/PaperPulse)
 [![IRC Intelligence Dashboard](https://img.shields.io/github/languages/top/Tansiv/IRC-intelligence-dashboard?label=IRC%20Dashboard&style=flat-square&color=7C3AED)](https://github.com/Tansiv/IRC-intelligence-dashboard)
 [![FunQuiz3D](https://img.shields.io/github/languages/top/Tansiv/FunQuiz3D?label=FunQuiz3D&style=flat-square&color=7C3AED)](https://github.com/Tansiv/FunQuiz3D)
 [![Task Manager](https://img.shields.io/github/languages/top/Tansiv/task-manager?label=Task%20Manager&style=flat-square&color=7C3AED)](https://github.com/Tansiv/task-manager)
 [![OIBSIP](https://img.shields.io/github/languages/top/Tansiv/OIBSIP?label=OIBSIP&style=flat-square&color=7C3AED)](https://github.com/Tansiv/OIBSIP)
 
 **[Contribution activity](https://github.com/Tansiv?tab=overview&from=2024-01-01&to=2026-12-31)** · **[All repositories](https://github.com/Tansiv?tab=repositories)**
+
+</div>
+
+## Contribution snake
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Tansiv/Tansiv/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Tansiv/Tansiv/output/github-snake.svg" />
+  <img alt="Animated snake eating my GitHub contribution graph" src="https://raw.githubusercontent.com/Tansiv/Tansiv/output/github-snake.svg" />
+</picture>
 
 </div>
 
